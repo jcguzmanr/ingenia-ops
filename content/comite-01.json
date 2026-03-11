@@ -1,0 +1,637 @@
+{
+  "meta": {
+    "title": "Comité Estratégico 01",
+    "subtitle": "Primer Comité Consultivo Estratégico — Ingenia Latam",
+    "presenter": "Juan Carlos Guzmán",
+    "role": "Director de Operaciones Consultivas & Pipeline",
+    "date": "Marzo 2026",
+    "slug": "comite-01"
+  },
+  "frames": [
+    {
+      "id": "quien-soy",
+      "title": "Juan Carlos Guzmán",
+      "subtitle": "Director de Operaciones Consultivas & Pipeline",
+      "layout": "hero",
+      "content": {
+        "headline": "Conectar estrategia, operación y crecimiento — asegurar que lo que Ingenia promete, se cumpla con sistema.",
+        "introText": "Entro con foco en tres ejes: gobernanza de cuentas, modelo consultivo y pipeline.",
+        "cards": [
+          {
+            "icon": "🏛️",
+            "title": "Gobernanza de Cuentas",
+            "items": [
+              "Roadmap + sistema + seguimiento"
+            ]
+          },
+          {
+            "icon": "🔧",
+            "title": "Modelo Consultivo",
+            "items": [
+              "Estrategia → ejecución sin fisuras"
+            ]
+          },
+          {
+            "icon": "📈",
+            "title": "Crecimiento (Pipeline)",
+            "items": [
+              "Proceso visible y gestionado"
+            ]
+          }
+        ]
+      },
+      "quote": "Soy Juan Carlos Guzmán. Mi rol es conectar estrategia, operación y crecimiento."
+    },
+    {
+      "id": "apertura",
+      "title": "¿Para qué estamos aquí?",
+      "subtitle": "Apertura del Comité Estratégico",
+      "layout": "pillars",
+      "content": {
+        "headline": "Este comité no es un status operativo.",
+        "subHeadline": "Es un espacio para tomar decisiones que protejan el modelo consultivo y el crecimiento de Ingenia.",
+        "pillars": [
+          {
+            "number": "01",
+            "word": "Decidir",
+            "description": "no informar",
+            "color": "#ff110a"
+          },
+          {
+            "number": "02",
+            "word": "Proteger",
+            "description": "cuentas, modelo, equipo",
+            "color": "#ff5800"
+          },
+          {
+            "number": "03",
+            "word": "Crecer",
+            "description": "pipeline, oportunidades, expansión",
+            "color": "#ff9400"
+          }
+        ],
+        "note": "Anticiparse, no recapitular. Pensar como partida de ajedrez: ¿cuál es el siguiente movimiento?"
+      },
+      "quote": "Mi responsabilidad no es revisar tareas. Es asegurar que operemos como un sistema consultivo que protege cuentas, talento y crecimiento."
+    },
+    {
+      "id": "contexto",
+      "title": "De dónde venimos → A dónde vamos",
+      "subtitle": "Contexto de transición",
+      "layout": "comparison",
+      "content": {
+        "leftColumn": {
+          "label": "ANTES",
+          "color": "#666666",
+          "items": [
+            "Operación reactiva en algunas cuentas",
+            "La estrategia se hacía pero no siempre bajaba con orden",
+            "Sin roadmap, la ejecución se dispersaba",
+            "Las cuentas dependían de personas, no de sistema"
+          ]
+        },
+        "rightColumn": {
+          "label": "AHORA",
+          "color": "#ff5800",
+          "items": [
+            "Modelo consultivo con gobernanza: negocio → marca → comunicación → creatividad",
+            "Director de Operaciones como guardián del sistema",
+            "Roadmap obligatorio en cuentas estratégicas",
+            "Comité Estratégico como espacio de decisión recurrente"
+          ]
+        },
+        "detail": "El roadmap es la herramienta de gobernanza — protege la estrategia de los cambios de timón constantes."
+      },
+      "quote": "Ingenia no vende piezas. Gobierna estrategia, comunicación y crecimiento de negocio."
+    },
+    {
+      "id": "mi-rol",
+      "title": "Mi rol concreto",
+      "subtitle": "Director de Operaciones Consultivas & Pipeline",
+      "layout": "columns",
+      "content": {
+        "columns": [
+          {
+            "title": "Gobernanza de Cuentas",
+            "color": "#ff110a",
+            "items": [
+              "Roadmap por cuenta estratégica",
+              "KPIs y seguimiento",
+              "Anticipar riesgos"
+            ]
+          },
+          {
+            "title": "Sistema Consultivo",
+            "color": "#ff5800",
+            "items": [
+              "Conectar estrategia ↔ ejecución",
+              "Proteger carga del equipo",
+              "Calidad del entregable estratégico"
+            ]
+          },
+          {
+            "title": "Crecimiento de Negocio",
+            "color": "#ff9400",
+            "items": [
+              "Pipeline visible y gestionado",
+              "Oportunidades fuera de fee identificadas",
+              "Prospectos con proceso claro"
+            ]
+          }
+        ],
+        "note": "Ver más allá de lo evidente. No solo trazar, sino leer la situación, anticipar lo que viene y compartir esa lectura con el equipo."
+      },
+      "quote": "Mi trabajo se divide en tres ejes: que las cuentas tengan sistema, que el modelo se cumpla, y que el negocio crezca."
+    },
+    {
+      "id": "caso-escuela",
+      "title": "Caso de aprendizaje",
+      "subtitle": "¿Qué pasó y qué aprendimos?",
+      "layout": "timeline",
+      "content": {
+        "steps": [
+          { "label": "Estrategia", "status": "ok", "detail": "Se hizo bien el diagnóstico y la estrategia" },
+          { "label": "Roadmap", "status": "fail", "detail": "No se tradujo en un plan con fases, tiempos y responsables" },
+          { "label": "Ejecución", "status": "fail", "detail": "La ejecutiva quedó sola resolviendo día a día" },
+          { "label": "Medición", "status": "fail", "detail": "No hubo ciclo de aprendizaje ni retroalimentación" }
+        ],
+        "lessonsTable": {
+          "headers": ["Lo que faltó", "Lo que ahora existe"],
+          "rows": [
+            ["Roadmap post-estrategia", "Roadmap obligatorio por cuenta"],
+            ["Gobernanza de cuenta", "Comité Estratégico + seguimiento mensual"],
+            ["Roles definidos en ejecución", "Director de Ops custodia el sistema"],
+            ["Medición de impacto", "KPIs consultivos, no solo de entrega"],
+            ["Protección contra cambios de timón", "Roadmap como escudo"]
+          ]
+        },
+        "speech": "No cuento esto para señalar a nadie. Lo cuento porque es exactamente el tipo de situación que mi rol existe para prevenir."
+      },
+      "quote": "Mi rol existe para que esto no vuelva a pasar."
+    },
+    {
+      "id": "reglas",
+      "title": "Reglas del Comité Estratégico",
+      "subtitle": "Lo que sí y lo que no",
+      "layout": "comparison",
+      "content": {
+        "leftColumn": {
+          "label": "ESTE COMITÉ SÍ",
+          "color": "#ff5800",
+          "items": [
+            "Decide dirección estratégica",
+            "Protege cuentas y modelo",
+            "Revisión Pipeline y crecimiento",
+            "Anticipa riesgos y lee contexto",
+            "Busca consenso entre perfiles"
+          ]
+        },
+        "rightColumn": {
+          "label": "ESTE COMITÉ NO",
+          "color": "#666666",
+          "items": [
+            "Revisa piezas o campañas",
+            "Hace status de tareas",
+            "Entra a detalle operativo",
+            "Resuelve urgencias del día",
+            "Recuenta actividades pasadas"
+          ]
+        }
+      },
+      "quote": "Si en algún momento este comité se vuelve táctico, yo lo voy a subir. No por jerarquía, sino porque ese es mi trabajo."
+    },
+    {
+      "id": "ejemplos",
+      "title": "Ejemplos: ¿Comité o no?",
+      "subtitle": "Anclar con casos concretos",
+      "layout": "examples",
+      "content": {
+        "examples": [
+          {
+            "label": "Tema válido",
+            "text": "Entró persona nueva en dirección de comunicaciones de Vitapro. ¿Cómo afecta nuestro plan de fidelización de la cuenta?",
+            "explanation": "Decisión estratégica. Se evalúa, se decide siguiente movimiento.",
+            "valid": true
+          },
+          {
+            "label": "Tema NO válido",
+            "text": "Hace 3 días mandamos correo a Vitapro. Hoy respondieron.",
+            "explanation": "Eso es estatus. Va en reunión operativa con el equipo.",
+            "valid": false
+          },
+          {
+            "label": "Tema válido",
+            "text": "La licitación de [prospecto] se siente desestructurada. ¿Seguimos invirtiendo horas-hombre o paramos?",
+            "explanation": "Decisión de recursos. Se decide con data.",
+            "valid": true
+          },
+          {
+            "label": "Tema NO válido",
+            "text": "El acta consultiva de MSI la tenemos que entregar el viernes.",
+            "explanation": "Se maneja en reunión aparte con Rodrigo/equipo.",
+            "valid": false
+          }
+        ]
+      },
+      "quote": "Este comité piensa en ajedrez: cuál es el siguiente movimiento, no cuál fue el último."
+    },
+    {
+      "id": "cierre",
+      "title": "Lo que queda instalado hoy",
+      "subtitle": "Cierre",
+      "layout": "closing",
+      "content": {
+        "blocks": [
+          {
+            "number": "1",
+            "title": "Gobernanza",
+            "description": "Las cuentas deben tener sistema. Roadmap + roles + seguimiento.",
+            "color": "#ff110a"
+          },
+          {
+            "number": "2",
+            "title": "Modelo Consultivo",
+            "description": "Estrategia → roadmap → campañas. No al revés. Nunca más al revés.",
+            "color": "#ff5800"
+          },
+          {
+            "number": "3",
+            "title": "Crecimiento",
+            "description": "Pipeline visible. Proceso claro. Revisión Pipeline en ClickUp — próxima sesión.",
+            "color": "#ff9400"
+          }
+        ],
+        "speech": "Cada sesión de este comité voy a llegar con contexto, hipótesis y lectura propia de la situación — no con lista de tareas.",
+        "finalQuote": "El objetivo no es acelerar la ejecución. Es reducir el riesgo de tomar malas decisiones.",
+        "modelFlow": "NEGOCIO → MARCA → COMUNICACIÓN → CREATIVIDAD"
+      }
+    },
+    {
+      "id": "pipeline-agent-intro",
+      "title": "Pipeline Agent",
+      "subtitle": "2 skills para decisiones asistidas por IA",
+      "tag": "Agente IA",
+      "layout": "hero",
+      "content": {
+        "headline": "La IA no toma decisiones. Prepara el terreno para que el comité decida mejor.",
+        "introText": "Pipeline Agent es una capa de inteligencia sobre el sistema operativo de Ingenia. Dos skills complementarios — y un mismo prerequisito: información centralizada en ClickUp. A mejor input, mejor output.",
+        "cards": [
+          {
+            "icon": "🎙️",
+            "title": "Skill 1 — Validador de Comité",
+            "items": [
+              "Input: transcripción de la sesión",
+              "Evalúa calidad del espacio en 6 criterios (0–10 pts)",
+              "Detecta si el comité decidió o solo informó",
+              "Genera alerta + recomendación para la siguiente sesión"
+            ]
+          },
+          {
+            "icon": "📡",
+            "title": "Skill 2 — Analista de Pipeline",
+            "items": [
+              "Input: datos del pipeline en ClickUp",
+              "Lee tensiones, hipótesis, etapas y movimientos",
+              "Genera inferencias estratégicas y detecta riesgos",
+              "Entrega lectura previa al comité con decisiones sugeridas"
+            ]
+          },
+          {
+            "icon": "🗄️",
+            "title": "Prerequisito — Info centralizada",
+            "items": [
+              "Ambos skills dependen de datos bien estructurados",
+              "El esfuerzo principal: concentrar la info en ClickUp",
+              "La IA amplifica lo que ya existe — sin datos, no hay inferencia"
+            ]
+          }
+        ]
+      },
+      "quote": "Cada comité bien corrido y cada pipeline bien registrado es combustible para que la IA trabaje."
+    },
+    {
+      "id": "quorum",
+      "title": "Skill 1 — Validador de Comité",
+      "subtitle": "¿El espacio estratégico está funcionando?",
+      "tag": "Agente IA",
+      "layout": "hero",
+      "content": {
+        "headline": "¿Cómo sabemos si el comité está funcionando?",
+        "introText": "Cada reunión deja una transcripción. Esa transcripción no debería archivarse — debería ser analizada. Pipeline Agent lo hace automáticamente: lee la transcripción del comité, mide contra 6 criterios estratégicos (10 puntos) y genera un reporte de calidad del espacio.",
+        "cards": [
+          {
+            "icon": "📖",
+            "title": "Lee",
+            "items": [
+              "Recibe la transcripción automática del comité",
+              "Segmenta por turno de habla",
+              "Clasifica cada segmento: estratégico, táctico o neutro"
+            ]
+          },
+          {
+            "icon": "📊",
+            "title": "Mide",
+            "items": [
+              "Evalúa 6 criterios de calidad del espacio",
+              "Puntaje de 0 a 10 por sesión",
+              "Detecta si el comité decidió o solo informó"
+            ]
+          },
+          {
+            "icon": "🔄",
+            "title": "Retroalimenta",
+            "items": [
+              "Genera reporte automático post-sesión",
+              "Alerta principal + recomendación para la siguiente",
+              "Acumula tendencias en dashboard longitudinal"
+            ]
+          }
+        ]
+      },
+      "quote": "Lee. Mide. Retroalimenta."
+    },
+    {
+      "id": "quorum-criterios",
+      "title": "Los 6 criterios",
+      "subtitle": "10 puntos en total — sobre la calidad del espacio, no del contenido",
+      "tag": "Agente IA",
+      "layout": "columns",
+      "content": {
+        "columns": [
+          {
+            "title": "Decisiones + Táctica",
+            "color": "#ff110a",
+            "items": [
+              "[1] Decisiones estratégicas (0–3 pts)",
+              "¿Se tomaron decisiones con responsable y dirección clara?",
+              "0 = ninguna / 1 = una / 2 = dos / 3 = tres o más",
+              "[2] Contenido táctico (0–2 pts)",
+              "¿Cuánto tiempo se habló de tareas, entregas, fechas?",
+              "< 10% = 2 pts / 10–25% = 1 pt / > 25% = 0"
+            ]
+          },
+          {
+            "title": "Anticipación + Conducción",
+            "color": "#ff5800",
+            "items": [
+              "[3] Anticipación vs. recapitulación (0–2 pts)",
+              "¿El foco fue en lo que viene o en lo que ya pasó?",
+              "Predomina anticipación = 2 / equilibrado = 1 / recuento = 0",
+              "[4] Lectura propia del conductor (0–1 pt)",
+              "¿JC compartió su interpretación del contexto, no solo datos?",
+              "1 = sí / 0 = no"
+            ]
+          },
+          {
+            "title": "Perfiles + Cierre",
+            "color": "#ff9400",
+            "items": [
+              "[5] Participación de perfiles (0–1 pt)",
+              "¿Intervinieron los perfiles relevantes cuando el tema lo requería?",
+              "1 = sí / 0 = no",
+              "[6] Output accionable (0–1 pt)",
+              "¿El cierre dejó compromisos o siguientes pasos claros?",
+              "1 = sí / 0 = no"
+            ]
+          }
+        ],
+        "note": "El agente no evalúa el contenido de negocio — evalúa si el espacio funcionó como debe funcionar."
+      }
+    },
+    {
+      "id": "quorum-resultado",
+      "title": "El veredicto post-sesión",
+      "subtitle": "Qué pasa después de cada comité",
+      "tag": "Agente IA",
+      "layout": "closing",
+      "content": {
+        "blocks": [
+          {
+            "number": "≥8",
+            "title": "Comité en nivel",
+            "description": "✅ El espacio funcionó como debe. Decisiones tomadas, foco estratégico, output claro.",
+            "color": "#ff110a"
+          },
+          {
+            "number": "≥5",
+            "title": "Comité en desarrollo",
+            "description": "⚠️ Señales de mejora. Una o más dimensiones débiles — el agente lo alerta y recomienda acción concreta.",
+            "color": "#ff5800"
+          },
+          {
+            "number": "<5",
+            "title": "Comité derivó a estatus",
+            "description": "❌ El espacio no cumplió su función. Más táctico que estratégico — hay que intervenir en la siguiente sesión.",
+            "color": "#ff9400"
+          }
+        ],
+        "speech": "Con 4+ sesiones, Pipeline Agent detecta alertas recurrentes: si 'contenido táctico supera 20%' aparece en 3 de 4 comités, la señal es clara. No es un dato de sesión — es un patrón del sistema.",
+        "finalQuote": "El agente no evalúa si las decisiones fueron correctas. Evalúa si el espacio funcionó como debe funcionar.",
+        "modelFlow": "COMITÉ → TRANSCRIPCIÓN → PIPELINE AGENT → REPORTE → DASHBOARD"
+      },
+      "quote": "El agente no evalúa si las decisiones fueron correctas. Evalúa si el espacio funcionó como debe funcionar."
+    },
+    {
+      "id": "skill-analista-pipeline",
+      "title": "Skill 2 — Analista de Pipeline",
+      "subtitle": "De datos operativos a lectura estratégica",
+      "tag": "Agente IA",
+      "layout": "hero",
+      "content": {
+        "headline": "Lee el pipeline. Detecta patrones. Entrega contexto para decidir.",
+        "introText": "El Analista de Pipeline conecta la data operativa con el pensamiento estratégico. No reemplaza el juicio del comité — lo informa con contexto, riesgos y oportunidades que serían invisibles sin el sistema. Su output es el análisis que el comité recibe antes de cada sesión.",
+        "cards": [
+          {
+            "icon": "📥",
+            "title": "Lee",
+            "items": [
+              "Pipeline en ClickUp: empresas, etapas, tensiones, hipótesis",
+              "Movimientos recientes y cuentas sin activar",
+              "Próximos pasos definidos vs. sin definir"
+            ]
+          },
+          {
+            "icon": "🔍",
+            "title": "Infiere",
+            "items": [
+              "Riesgos sistémicos (dependencias, ausencias, patrones)",
+              "Cuentas con profundidad consultiva vs. cuentas tácticas",
+              "Oportunidades subdesarrolladas en el pipeline activo"
+            ]
+          },
+          {
+            "icon": "📋",
+            "title": "Entrega",
+            "items": [
+              "Reporte previo al comité con lectura propia",
+              "Decisiones sugeridas con pregunta de comité para cada una",
+              "Fotografía del pipeline con semáforos de actividad"
+            ]
+          }
+        ]
+      },
+      "quote": "El pipeline no habla solo. El Skill 2 lo traduce al lenguaje del comité."
+    },
+    {
+      "id": "analisis-pipeline",
+      "title": "Análisis Pipeline — 11 de marzo",
+      "subtitle": "Output — Skill 2 · Primera ejecución",
+      "tag": "Agente IA",
+      "layout": "hero",
+      "content": {
+        "headline": "46 empresas. 13 con movimiento real. 2 con tensión articulada.",
+        "introText": "Lectura de la data real del pipeline migrado a ClickUp bajo criterios del comité estratégico. No es un status de tareas — es inteligencia comercial.",
+        "cards": [
+          {
+            "icon": "📊",
+            "title": "Volumen vs. movimiento",
+            "items": [
+              "46 empresas en pipeline",
+              "Solo 13 tienen movimiento real (28%)",
+              "32 sin contacto iniciado (70%)",
+              "1 descartado formalmente"
+            ]
+          },
+          {
+            "icon": "⚡",
+            "title": "Profundidad consultiva",
+            "items": [
+              "Solo 2 con tensión articulada: Gloria y Oka",
+              "Solo 2 con hipótesis estratégica",
+              "11 con próximo paso definido",
+              "35 sin siguiente movimiento"
+            ]
+          },
+          {
+            "icon": "🔴",
+            "title": "Señales de riesgo",
+            "items": [
+              "En 9 de 11 cuentas activas, Luis inició el contacto",
+              "Sin regla formal de seguimiento",
+              "Sin cultura de descarte",
+              "Sin calendarización de revisión"
+            ]
+          }
+        ]
+      },
+      "quote": "El pipeline no es un problema de nombres. Es un problema de sistema."
+    },
+    {
+      "id": "decisiones-pipeline",
+      "title": "4 decisiones en la mesa",
+      "subtitle": "Temas de comité — no son status",
+      "tag": "Agente IA",
+      "layout": "closing",
+      "content": {
+        "blocks": [
+          {
+            "number": "D1",
+            "title": "Oka — ¿Gobernanza lista?",
+            "description": "Cuenta más avanzada. Tensión articulada. Esperando hallazgos de Studio A. ¿El equipo está definido? ¿El fee refleja valor consultivo o estamos entrando por precio?",
+            "color": "#ff110a"
+          },
+          {
+            "number": "D2",
+            "title": "Nicovita — Control de sobreentrega",
+            "description": "Roadmap-SOW ya enviado. ¿Los entregables están acotados? ¿El fee cubre lo prometido? Si no se controla ahora, será la cuenta con más horas y menor retorno.",
+            "color": "#ff5800"
+          },
+          {
+            "number": "D3",
+            "title": "Trupal — ¿Hipótesis o no?",
+            "description": "Primera reunión ya fue (9 de marzo). Transcripción disponible. ¿Salió tensión real? ¿La hipótesis justifica seguir invirtiendo tiempo? ¿O fue una conversación táctica?",
+            "color": "#ff9400"
+          },
+          {
+            "number": "D4",
+            "title": "8 cuentas — Protocolo de seguimiento",
+            "description": "Ferreycorp: +20 días sin respuesta. Hoy no existe regla formal. ¿A cuántos días escalamos? ¿A cuántos descartamos? Hay cuentas que pueden quedarse en espera por meses sin que nadie lo note.",
+            "color": "#ff110a"
+          }
+        ],
+        "speech": "Si no hay tensión articulada después de la primera reunión, hay que decidir: ¿invertimos otra reunión para profundizar o lo catalogamos como cuenta táctica?"
+      },
+      "quote": "Las cuentas no se mueven solas. Sin protocolo, el pipeline se congela sin que nadie lo decida."
+    },
+    {
+      "id": "riesgos-pipeline",
+      "title": "5 riesgos detectados",
+      "subtitle": "Lo que la data revela sobre la salud del pipeline",
+      "tag": "Agente IA",
+      "layout": "columns",
+      "content": {
+        "columns": [
+          {
+            "title": "Data del pipeline",
+            "color": "#ff110a",
+            "items": [
+              "R1 — Pipeline inflado: 70% sin contacto iniciado. Reportar '46 empresas' cuando solo 13 tienen movimiento distorsiona las decisiones de inversión de tiempo.",
+              "R4 — Sin cultura de descarte: 1 empresa descartada de 46. Estadísticamente improbable — hay cuentas que deberían estar pausadas o descartadas pero nadie lo ha decidido."
+            ]
+          },
+          {
+            "title": "Personas y activación",
+            "color": "#ff5800",
+            "items": [
+              "R2 — Dependencia de Luis: En 9 de 11 cuentas con interacción, Luis inició el contacto. Si Luis se enfoca en operación, el pipeline se congela. No hay segundo activador.",
+              "R3 — Solo 2 cuentas con profundidad consultiva: Gloria y Oka tienen tensión + hipótesis. Las otras 9 activas tienen interacción pero no han abierto espacio consultivo real."
+            ]
+          },
+          {
+            "title": "Sistema y ritmo",
+            "color": "#ff9400",
+            "items": [
+              "R5 — Sin calendarización de revisión: Ninguna empresa tiene fecha de última o próxima revisión en el sistema. Las cuentas se revisan cuando alguien se acuerda, no cuando el sistema lo pide."
+            ]
+          }
+        ],
+        "note": "Los 5 riesgos apuntan a lo mismo: operamos con intención, no con sistema."
+      },
+      "quote": "Un pipeline sin sistema no es pipeline — es una lista de deseos."
+    },
+    {
+      "id": "propuestas-pipeline",
+      "title": "Para decidir hoy",
+      "subtitle": "5 propuestas concretas",
+      "tag": "Agente IA",
+      "layout": "closing",
+      "content": {
+        "blocks": [
+          {
+            "number": "1",
+            "title": "Protocolo de seguimiento",
+            "description": "15 días → segundo toque. 30 días → semáforo en comité. 45 días → decisión formal de pausar o descartar.",
+            "color": "#ff110a"
+          },
+          {
+            "number": "2",
+            "title": "Limpiar la data",
+            "description": "Separar las 32 'Sin contactar' en un backlog diferenciado. Que no inflen el pipeline activo — el número visible debe reflejar la realidad.",
+            "color": "#ff5800"
+          },
+          {
+            "number": "3",
+            "title": "Preparar tensión e hipótesis",
+            "description": "Asignar preparación estratégica para las 8 cuentas en 'Registrado' antes del siguiente comité. Tarea de inteligencia comercial, no operativa.",
+            "color": "#ff9400"
+          },
+          {
+            "number": "4",
+            "title": "Segundo activador de pipeline",
+            "description": "¿Quién más puede activar pipeline además de Luis? ¿Rodrigo? ¿JC en ciertos verticales? Decisión de gobernanza que protege la continuidad.",
+            "color": "#ff110a"
+          },
+          {
+            "number": "5",
+            "title": "Calendarizar revisión formal",
+            "description": "Cada 2 semanas, con semáforos actualizados en ClickUp. No cuando alguien se acuerda — cuando el sistema lo pide.",
+            "color": "#ff5800"
+          }
+        ],
+        "finalQuote": "El pipeline no se mueve solo. Se mueve cuando hay sistema, protocolo y ritmo.",
+        "modelFlow": "PROTOCOLO → LIMPIEZA → TENSIÓN → GOBERNANZA → RITMO"
+      },
+      "quote": "Hoy no es un status. Es una sesión de decisiones que definen cómo opera el pipeline a partir de mañana."
+    }
+  ]
+}

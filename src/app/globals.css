@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff110a;
+  --color-secondary: #ff5800;
+  --color-accent: #ff9400;
+  --color-muted: #666666;
+
+  --font-heading: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+  --font-body: 'DM Sans', 'Segoe UI', Arial, sans-serif;
+}
+
+:root {
+  --color-bg: #111111;
+  --color-bg-secondary: #1a1a1a;
+  --color-text: #ffffff;
+  --color-text-muted: #999999;
+  --color-card-bg: rgba(255, 255, 255, 0.04);
+  --color-card-border: rgba(255, 88, 0, 0.12);
+  --color-card-border-hover: rgba(255, 88, 0, 0.3);
+  --color-sidebar-bg: #0a0a0a;
+  --color-sidebar-border: rgba(255, 255, 255, 0.08);
+  --color-sidebar-hover: rgba(255, 255, 255, 0.05);
+  --color-sidebar-active: rgba(255, 17, 10, 0.1);
+  --color-quote-border: #ff5800;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="light"] {
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f8f8f8;
+  --color-text: #1a1a1a;
+  --color-text-muted: #666666;
+  --color-card-bg: #f8f8f8;
+  --color-card-border: rgba(255, 88, 0, 0.15);
+  --color-card-border-hover: rgba(255, 88, 0, 0.35);
+  --color-sidebar-bg: #f5f5f5;
+  --color-sidebar-border: rgba(0, 0, 0, 0.08);
+  --color-sidebar-hover: rgba(0, 0, 0, 0.04);
+  --color-sidebar-active: rgba(255, 17, 10, 0.08);
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 88, 0, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 88, 0, 0.5);
+}
+
+/* Section target offset for fixed header */
+[id] {
+  scroll-margin-top: 2rem;
+}
+
+/* Asterisk spin animation (similar to Claude logo) */
+@keyframes asterisk-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.asterisk-spin {
+  animation: asterisk-spin 4s linear infinite;
+}
+
+/* Gentle pulse for active indicator */
+@keyframes asterisk-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(0.85); }
+}
+
+.asterisk-pulse {
+  animation: asterisk-pulse 2s ease-in-out infinite;
+}
