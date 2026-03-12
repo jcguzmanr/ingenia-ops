@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "title": "Comité Estratégico 01",
+    "subtitle": "Presentación inaugural — Comité Estratégico Ingenia Latam",
+    "presenter": "Juan Carlos Guzmán",
+    "role": "Director de Operaciones Consultivas & Pipeline",
+    "date": "Marzo 2026",
+    "slug": "comite-01-v2"
+  },
+  "frames": [
+    {
+      "id": "quien-soy",
+      "title": "Juan Carlos Guzmán",
+      "subtitle": "Director de Operaciones Consultivas & Pipeline",
+      "layout": "hero",
+      "content": {
+        "headline": "Conectar estrategia, operación y crecimiento — asegurar que lo que Ingenia promete, se cumpla con sistema.",
+        "introText": "Entro con foco en tres ejes: gobernanza de cuentas, modelo consultivo y pipeline.",
+        "cards": [
+          {
+            "icon": "🏛️",
+            "title": "Gobernanza de Cuentas",
+            "items": ["Roadmap + sistema + seguimiento"]
+          },
+          {
+            "icon": "🔧",
+            "title": "Modelo Consultivo",
+            "items": ["Estrategia → ejecución sin fisuras"]
+          },
+          {
+            "icon": "📈",
+            "title": "Crecimiento (Pipeline)",
+            "items": ["Proceso visible y gestionado"]
+          }
+        ]
+      },
+      "quote": "Soy Juan Carlos Guzmán. Mi rol es conectar estrategia, operación y crecimiento."
+    },
+    {
+      "id": "apertura",
+      "title": "¿Para qué estamos aquí?",
+      "subtitle": "Apertura del Comité Estratégico",
+      "layout": "pillars",
+      "content": {
+        "headline": "Este comité no es un status operativo.",
+        "subHeadline": "Es un espacio para tomar decisiones que protejan el modelo consultivo y el crecimiento de Ingenia.",
+        "pillars": [
+          {
+            "number": "01",
+            "word": "Decidir",
+            "description": "no informar",
+            "color": "#ff110a"
+          },
+          {
+            "number": "02",
+            "word": "Proteger",
+            "description": "cuentas, modelo, equipo",
+            "color": "#ff5800"
+          },
+          {
+            "number": "03",
+            "word": "Crecer",
+            "description": "pipeline, oportunidades, expansión",
+            "color": "#ff9400"
+          }
+        ],
+        "note": "Anticiparse, no recapitular. Pensar como partida de ajedrez: ¿cuál es el siguiente movimiento?"
+      },
+      "quote": "Mi responsabilidad no es revisar tareas. Es asegurar que operemos como un sistema consultivo que protege cuentas, talento y crecimiento."
+    },
+    {
+      "id": "contexto",
+      "title": "De dónde venimos → A dónde vamos",
+      "subtitle": "El diferenciador es el modelo, no solo la experiencia",
+      "layout": "comparison",
+      "content": {
+        "leftColumn": {
+          "label": "ANTES",
+          "color": "#666666",
+          "items": [
+            "Operación reactiva en algunas cuentas",
+            "La estrategia se hacía pero no siempre bajaba con orden",
+            "Sin roadmap, la ejecución se dispersaba — cliente pedía algo fuera de estrategia y se hacía sin cuestionar",
+            "Sin gobernanza, las cuentas dependían de personas, no de sistema"
+          ]
+        },
+        "rightColumn": {
+          "label": "AHORA — El Modelo Consultivo Ingenia",
+          "color": "#ff5800",
+          "items": [
+            "Roadmap → SOW → Contrato → Gobernanza → Arquitectura Estratégica → Ejecución → Métricas → Aprendizajes",
+            "Este modelo es la base aceptada por el cliente — todo se ordena desde aquí",
+            "Director de Operaciones Consultivas como guardián del sistema",
+            "Comité Estratégico como espacio de decisión recurrente"
+          ]
+        },
+        "detail": "Cuando el modelo entra en la cabeza del cliente, el SOW sale como método consultivo, no como lista de piezas. Sin modelo, la sensación termina siendo: 'Les vendieron estrategia pero hicieron lo que les pedimos.'"
+      },
+      "quote": "Lo que diferencia a Ingenia no es solo la experiencia — es el modelo."
+    },
+    {
+      "id": "mi-rol",
+      "title": "Mi rol concreto",
+      "subtitle": "Director de Operaciones Consultivas & Pipeline — 3 ejes",
+      "layout": "columns",
+      "content": {
+        "columns": [
+          {
+            "title": "Gobernanza de Cuentas",
+            "color": "#ff110a",
+            "items": [
+              "Roadmap por cuenta estratégica",
+              "KPIs y seguimiento",
+              "Anticipar riesgos"
+            ]
+          },
+          {
+            "title": "Sistema Consultivo",
+            "color": "#ff5800",
+            "items": [
+              "Conectar estrategia ↔ ejecución",
+              "Proteger carga del equipo",
+              "Calidad del entregable estratégico"
+            ]
+          },
+          {
+            "title": "Crecimiento de Negocio",
+            "color": "#ff9400",
+            "items": [
+              "Pipeline visible y gestionado",
+              "Oportunidades fuera de fee identificadas",
+              "Prospectos con proceso claro"
+            ]
+          }
+        ],
+        "note": "Ver más allá de lo evidente. No solo trazar, sino leer la situación, anticipar lo que viene y compartir esa lectura con el equipo."
+      },
+      "quote": "En los tres ejes, mi enfoque es anticiparme — no esperar a que el problema aparezca, sino leerlo antes."
+    },
+    {
+      "id": "caso-escuela",
+      "title": "Caso de aprendizaje",
+      "subtitle": "¿Qué pasó y qué aprendimos?",
+      "layout": "timeline",
+      "content": {
+        "steps": [
+          { "label": "Estrategia", "status": "ok", "detail": "Sólida — diagnóstico y estrategia bien ejecutados" },
+          { "label": "Roadmap", "status": "fail", "detail": "Se saltó — sin traducción a plan con fases, tiempos y responsables" },
+          { "label": "Gobernanza", "status": "fail", "detail": "Se saltó — ejecución sin roles ni escudo ante cambios de timón" },
+          { "label": "Ejecución", "status": "fail", "detail": "Reactiva — la ejecutiva quedó sola respondiendo pedidos del cliente" },
+          { "label": "Métricas", "status": "fail", "detail": "Sin ciclo de aprendizaje ni retroalimentación al modelo" }
+        ],
+        "lessonsTable": {
+          "headers": ["Paso del modelo que se saltó", "Lo que ahora existe"],
+          "rows": [
+            ["Roadmap post-estrategia", "Roadmap obligatorio por cuenta"],
+            ["SOW / Gobernanza de cuenta", "Comité Estratégico + seguimiento mensual"],
+            ["Roles definidos en ejecución", "Director de Ops custodia el sistema"],
+            ["Métricas de impacto", "KPIs consultivos, no solo de entrega"],
+            ["Ciclo de aprendizaje", "Retroalimentación al modelo después de cada ciclo"],
+            ["Protección contra cambios de timón", "Roadmap como escudo — todo pedido se alinea o se cuestiona"]
+          ]
+        },
+        "speech": "No cuento esto para señalar a nadie. Lo cuento porque es exactamente el tipo de situación que mi rol existe para prevenir. La estrategia estaba bien. Lo que faltó fue el sistema que conecta estrategia con ejecución: roadmap, gobernanza, roles claros y medición. Eso es lo que estamos instalando."
+      },
+      "quote": "Mi rol existe para que esto no vuelva a pasar."
+    },
+    {
+      "id": "reglas",
+      "title": "Reglas del Comité Estratégico",
+      "subtitle": "Lo que sí y lo que no",
+      "layout": "comparison",
+      "content": {
+        "leftColumn": {
+          "label": "ESTE COMITÉ SÍ",
+          "color": "#ff5800",
+          "items": [
+            "Decide dirección estratégica",
+            "Protege cuentas y modelo",
+            "Revisión Pipeline y crecimiento",
+            "Anticipa riesgos y lee contexto",
+            "Busca consenso entre perfiles"
+          ]
+        },
+        "rightColumn": {
+          "label": "ESTE COMITÉ NO",
+          "color": "#666666",
+          "items": [
+            "Revisa piezas o campañas",
+            "Hace status de tareas",
+            "Entra a detalle operativo",
+            "Resuelve urgencias del día",
+            "Recuenta actividades pasadas"
+          ]
+        }
+      },
+      "quote": "Si en algún momento este comité se vuelve táctico, yo lo voy a subir. No por jerarquía, sino porque ese es mi trabajo: proteger este espacio para que sirva."
+    },
+    {
+      "id": "ejemplos",
+      "title": "Ejemplos: ¿Comité o no?",
+      "subtitle": "Anclar con casos concretos",
+      "layout": "examples",
+      "content": {
+        "examples": [
+          {
+            "label": "Tema válido",
+            "text": "Entró persona nueva en dirección de comunicaciones de Vitapro. ¿Cómo afecta nuestro plan de fidelización de la cuenta?",
+            "explanation": "Decisión estratégica. Se evalúa, se decide siguiente movimiento.",
+            "valid": true
+          },
+          {
+            "label": "Tema NO válido",
+            "text": "Hace 3 días mandamos correo a Vitapro. Hoy respondieron.",
+            "explanation": "Eso es estatus. Va en reunión operativa con el equipo.",
+            "valid": false
+          },
+          {
+            "label": "Tema válido",
+            "text": "La licitación de [prospecto] se siente desestructurada. ¿Seguimos invirtiendo horas-hombre o paramos?",
+            "explanation": "Decisión de recursos. Se decide con data.",
+            "valid": true
+          },
+          {
+            "label": "Tema NO válido",
+            "text": "El acta consultiva de MSI la tenemos que entregar el viernes.",
+            "explanation": "Se maneja en reunión aparte con Rodrigo/equipo.",
+            "valid": false
+          }
+        ]
+      },
+      "quote": "Este comité piensa en ajedrez: cuál es el siguiente movimiento, no cuál fue el último."
+    },
+    {
+      "id": "pipeline-temperatura",
+      "title": "Pipeline — ¿Dónde está el crecimiento?",
+      "subtitle": "Mapa de temperatura y decisiones — no listado de actividades",
+      "layout": "columns",
+      "content": {
+        "columns": [
+          {
+            "title": "🔴 Caliente",
+            "color": "#ff110a",
+            "items": [
+              "Propuesta activa, cliente esperando, deadline cercano",
+              "Acción: Decisión inmediata",
+              "¿Cuándo entregamos? ¿Quién gestiona?"
+            ]
+          },
+          {
+            "title": "🟡 Tibio",
+            "color": "#ff9400",
+            "items": [
+              "Proceso en marcha, sin urgencia pero con momentum",
+              "Acción: Seguimiento",
+              "¿Qué falta para avanzar?"
+            ]
+          },
+          {
+            "title": "🔵 Frío",
+            "color": "#666666",
+            "items": [
+              "Sin respuesta reciente, pero relación previa valiosa",
+              "Acción: Estrategia",
+              "¿Reactivamos? ¿Cómo? ¿Cuándo?"
+            ]
+          }
+        ],
+        "note": "Un prospecto frío NO se descarta si hubo relación previa y respuesta positiva anterior. Se reactiva con timing y canal adecuado."
+      },
+      "quote": "El pipeline no lo presento como lista de actividades. Lo presento como mapa de temperatura. Cada cuenta tiene una temperatura y una pregunta de decisión."
+    },
+    {
+      "id": "pipeline-cuentas",
+      "title": "Cuentas — Estado actual",
+      "subtitle": "Temperatura + pregunta de decisión por cuenta",
+      "layout": "closing",
+      "content": {
+        "blocks": [
+          {
+            "number": "🔴",
+            "title": "OCA — Caliente",
+            "description": "Equipo avanzando en presentación de licitación. ¿Cuándo está lista la presentación? ¿Quién gestiona la formalización con el gerente general?",
+            "color": "#ff110a"
+          },
+          {
+            "number": "🔴",
+            "title": "Trupal — Caliente",
+            "description": "3 propuestas pendientes: web, roadmap, landing Connect. ¿Cuándo entregamos las 3 propuestas? ¿Cuándo es la presentación?",
+            "color": "#ff5800"
+          },
+          {
+            "number": "🟡",
+            "title": "Ferray Corp — Por clasificar",
+            "description": "Proceso en evaluación. ¿Escalamos o mantenemos en espera estratégica?",
+            "color": "#ff9400"
+          },
+          {
+            "number": "🔵",
+            "title": "VitaPro — Por clasificar",
+            "description": "Cuenta con relación previa. Temperatura y decisión pendientes de análisis actualizado.",
+            "color": "#666666"
+          }
+        ],
+        "speech": "Indicadores de riesgo: +7 días sin avance en entregable → alerta amarilla. +14 días sin avance → alerta roja. +20 días sin respuesta de prospecto → evaluar reactivación o pausa.",
+        "modelFlow": "TEMPERATURA → CONTEXTO → DECISIÓN"
+      },
+      "quote": "El output de este bloque son decisiones: ¿avanzamos, pausamos o reactivamos?"
+    },
+    {
+      "id": "decisiones",
+      "title": "Decisiones para hoy",
+      "subtitle": "3 propuestas de sistema que necesitan consenso del comité",
+      "layout": "closing",
+      "content": {
+        "blocks": [
+          {
+            "number": "D1",
+            "title": "Roadmap obligatorio por cuenta",
+            "description": "Toda cuenta tiene roadmap. La diferencia es la profundidad, no la existencia. Premium (fee alto) → ROA profundo y complejo. Cuentas menores → ROA liviano pero real. Sin ROA no hay servicio consultivo — solo ejecución. ¿Se aprueba roadmap obligatorio con tiers de profundidad?",
+            "color": "#ff110a"
+          },
+          {
+            "number": "D2",
+            "title": "Gobernanza mensual de cuentas",
+            "description": "Revisión de temperatura y salud de cada cuenta en cada comité. Formato: temperatura + decisión + siguiente movimiento. ¿Se aprueba revisión mensual de cuentas con este formato?",
+            "color": "#ff5800"
+          },
+          {
+            "number": "D3",
+            "title": "Pipeline con clasificación frío/caliente",
+            "description": "Pipeline se revisa en cada comité con temperatura y decisiones. Centralización progresiva en ClickUp. ¿Se aprueba este modelo de revisión de pipeline?",
+            "color": "#ff9400"
+          }
+        ],
+        "speech": "No son recomendaciones — son propuestas de sistema que necesitan consenso del comité. Si las aprobamos, empiezan a operar desde el próximo ciclo.",
+        "modelFlow": "ROADMAP POR TIER → GOBERNANZA MENSUAL → PIPELINE CON TEMPERATURA"
+      },
+      "quote": "Traigo tres decisiones concretas a la mesa."
+    },
+    {
+      "id": "cierre",
+      "title": "Lo que queda instalado hoy",
+      "subtitle": "Cierre",
+      "layout": "closing",
+      "content": {
+        "blocks": [
+          {
+            "number": "1",
+            "title": "Gobernanza",
+            "description": "Toda cuenta tiene sistema. Roadmap por tier + roles + seguimiento.",
+            "color": "#ff110a"
+          },
+          {
+            "number": "2",
+            "title": "Modelo Consultivo",
+            "description": "Roadmap → SOW → Gobernanza → Ejecución → Métricas → Aprendizajes. El modelo es el diferenciador. No al revés. Nunca más al revés.",
+            "color": "#ff5800"
+          },
+          {
+            "number": "3",
+            "title": "Crecimiento",
+            "description": "Pipeline visible por temperatura. Frío / Tibio / Caliente — cada cuenta con decisión.",
+            "color": "#ff9400"
+          }
+        ],
+        "speech": "Cada sesión de este comité voy a llegar con contexto, hipótesis y lectura propia de la situación — no con lista de tareas. Voy a buscar la sensación de cada uno cuando el tema impacte su área. Y el output de cada comité siempre será una decisión, no un recuento.",
+        "finalQuote": "El objetivo no es acelerar la ejecución. Es reducir el riesgo de tomar malas decisiones.",
+        "modelFlow": "GOBERNANZA → MODELO CONSULTIVO → CRECIMIENTO"
+      }
+    }
+  ]
+}
